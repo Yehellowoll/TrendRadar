@@ -265,7 +265,7 @@ report:
 
   rank_threshold: 5                   # 排名高亮阈值（影响展示强调，不改变抓取范围）
 
-  max_news_per_keyword: 6             # 每个关键词组最大显示数量（0=不限制）
+  max_news_per_keyword: 12            # 每个关键词组最大显示数量（0=不限制）
                                       # 配合 frequency_words.txt 里的 @数字 使用，防止单组刷屏
 
 
